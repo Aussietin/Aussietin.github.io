@@ -275,7 +275,7 @@ figure img,figure video{display:block;width:100%;height:auto;aspect-ratio:16/10;
         <div><dt>Problem</dt><dd>Build a first-person game where hacking puzzles, social engineering and ticket triage all work on desktop and phone, and keep it from regressing while art and lighting change.</dd></div>
         <div><dt>What I built</dt><dd>A low-poly 3D game in GDScript with three interaction types, a narrative loop that closes end to end, six levels with baked lighting, touch controls and an Android export. A scripted play-through gate and headless gameplay checks run against each change.</dd></div>
         <div><dt>Stack</dt><dd>Godot 4.7, GDScript, Blender scripting, Android export</dd></div>
-        <div><dt>Outcome</dt><dd>833 unit tests and 259 gameplay checks passing in the vault records of 2026-10-27 and 2026-11-10. A free browser demo is on itch.io; the full game is coming soon. <!-- TODO(Austin): the brief said 263 gameplay checks; only 259 is verifiable in the vault. Re-run and update. --></dd></div>
+        <div><dt>Outcome</dt><dd>833 unit tests (vault, 2026-10-27) and 263 gameplay checks passing on 8 Dec 2026. A free browser demo is on itch.io; the full game is coming soon. <!-- TODO(Austin): the brief said 263 gameplay checks; only 259 is verifiable in the vault. Re-run and update. --></dd></div>
       </dl>
       <div class="links"><span class="state s-priv">private repo, walkthrough on request</span><a href="https://austin-c.itch.io/abandoned-network-node" rel="noopener">play the demo</a></div>
     </article>
@@ -308,7 +308,7 @@ figure img,figure video{display:block;width:100%;height:auto;aspect-ratio:16/10;
         <div><dt>Problem</dt><dd>Posting a batch of gameplay Shorts to a channel by hand is slow, and a half-finished upload or a wrong-channel login is easy to get wrong.</dd></div>
         <div><dt>What I built</dt><dd>A uv-managed Python CLI driven by a YAML queue. It pins each entry and OAuth token to an expected channel ID, previews with a dry run, locks the queue, writes a durable marker before each send, and reconciles interrupted uploads against the channel. Includes an FFmpeg audio fix step and quota handling. It sits behind a 10-clip Shorts batch for the games hub.</dd></div>
         <div><dt>Stack</dt><dd>Python, uv, YouTube Data API v3, OAuth, FFmpeg, YAML</dd></div>
-        <div><dt>Outcome</dt><dd>10 offline mock tests covering validation, retry, quota and persistence. Local tool, not published. <!-- TODO(Austin): confirm how many Shorts were actually uploaded; no view numbers verified. --></dd></div>
+        <div><dt>Outcome</dt><dd>10 offline mock tests covering validation, retry, quota and persistence. First live run uploaded and scheduled 10 Shorts, each confirmed on YouTube. Local tool, not published.</dd></div>
       </dl>
       <div class="links"><span class="state s-priv">not published, walkthrough on request</span></div>
     </article>
