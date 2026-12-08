@@ -3,25 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Austin Crozier: games, tools and self-hosted apps</title>
-<meta name="description" content="Austin Crozier builds games, tools and self-hosted apps. Mackay region, QLD.">
+<title>AussieTin: games and tools made solo in Queensland</title>
+<meta name="description" content="Play free browser games from Queensland, or grab Desk Hoon, Abandoned Network Node and the Aussie Christmas Game Kit on itch.io. Made solo by AussieTin.">
 <link rel="canonical" href="https://aussietin.github.io/">
 <meta name="theme-color" content="#0C0F0D">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Austin Crozier: games, tools and self-hosted apps">
-<meta property="og:description" content="Python, games and self-hosted tools. Each project says what it does, what it runs on and what state it is in.">
+<meta property="og:site_name" content="AussieTin">
+<meta property="og:title" content="AussieTin: games and tools made solo in Queensland">
+<meta property="og:description" content="Play free browser games from Queensland, or grab Desk Hoon, Abandoned Network Node and the Aussie Christmas Game Kit on itch.io. Made solo by AussieTin.">
 <meta property="og:url" content="https://aussietin.github.io/">
-<meta property="og:image" content="https://aussietin.github.io/assets/img/og-portfolio.png">
+<meta property="og:image" content="https://aussietin.github.io/assets/img/og-hub.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="A green >_ prompt above the text Austin Crozier, games, tools, self-hosted apps, on a dark background.">
+<meta property="og:image:alt" content="AussieTin: games and tools, made solo in Queensland, with art from Desk Hoon, Chroma Curve and Stormkeeper.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Austin Crozier: games, tools and self-hosted apps">
-<meta name="twitter:description" content="Python, games and self-hosted tools, small finished things.">
-<meta name="twitter:image" content="https://aussietin.github.io/assets/img/og-portfolio.png">
+<meta name="twitter:title" content="AussieTin: games and tools made solo in Queensland">
+<meta name="twitter:description" content="Play free browser games from Queensland, or grab Desk Hoon, Abandoned Network Node and the Aussie Christmas Game Kit on itch.io. Made solo by AussieTin.">
+<meta name="twitter:image" content="https://aussietin.github.io/assets/img/og-hub.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 
@@ -148,54 +150,190 @@ figure img,figure video{display:block;width:100%;height:auto;aspect-ratio:16/10;
 .foot-line a{color:var(--fg)}
 @media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:36px}.playbox iframe{height:520px}}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+/* games hub (mobile first) */
+.hub .wrap{max-width:1080px}
+.hub .mast{padding:18px 0}
+.hhero{padding:40px 0 28px}
+.hhero h1{font-size:clamp(28px,7vw,52px);line-height:1.05;letter-spacing:-.03em}
+.hhero .cta{margin-top:22px}
+.shelf{padding:36px 0 8px}
+.shelf>h2{font-family:var(--mono);font-weight:700;font-size:clamp(22px,5.5vw,32px);letter-spacing:-.02em;line-height:1.15}
+.shelf>p.sub{color:var(--dim);font-size:16px;margin:6px 0 20px}
+.cards{display:grid;grid-template-columns:1fr;gap:16px}
+.card{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--rule);border-radius:10px;overflow:hidden}
+.card img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:var(--void)}
+.card .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-family:var(--mono);font-size:19px;font-weight:700;line-height:1.2}
+.card p{color:var(--dim);font-size:15.5px;line-height:1.5;flex:1}
+.tag{display:inline-block;margin-left:6px;vertical-align:2px;padding:1px 7px;border:1px solid var(--amber);border-radius:4px;color:var(--amber);font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.05em;text-transform:uppercase}
+.buy{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:6px}
+.price{font-family:var(--mono);font-size:15px;color:var(--fg)}
+.price small{display:block;color:var(--faint);font-size:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;border-radius:6px;background:var(--green);color:var(--void);font-family:var(--mono);font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}
+.btn:hover{background:#5AF096}
+.btn.ghost{background:transparent;color:var(--fg);border:1px solid var(--rule)}
+.btn.ghost:hover{border-color:var(--fg)}
+.free .card h3 a{text-decoration:none}
+.free .card .btn{width:100%}
+.free .cards{grid-template-columns:repeat(2,1fr);gap:12px}
+.free .card .body{padding:10px 12px 12px;gap:6px}
+.free .card h3{font-size:15px}
+.free .card p{font-size:13.5px}
+.free .card .btn{min-height:40px;font-size:13px;padding:8px 10px}
+.shorts{display:flex;gap:12px;overflow-x:auto;padding-bottom:6px}
+.shorts a{flex:0 0 auto;width:150px;text-decoration:none;font-size:13px;color:var(--dim);font-family:var(--mono)}
+.shorts img{display:block;width:150px;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:8px;border:1px solid var(--rule);margin-bottom:6px}
+.more{margin-top:16px}
+.tools-intro{border-top:1px solid var(--rule);margin-top:48px}
+@media (min-width:700px){
+  .hhero{padding:64px 0 40px}
+  .cards{grid-template-columns:repeat(3,1fr);gap:20px}
+  .free .cards{grid-template-columns:repeat(3,1fr);gap:16px}
+  .shelf{padding:56px 0 8px}
+  .shorts a,.shorts img{width:180px}
+}
 </style>
 </head>
-<body>
+<body class="hub">
 <div class="wrap">
 
 <header class="mast">
-  <a class="mark" href="#" aria-label="Top of page">&gt;_</a>
-  <nav aria-label="Sections"><a href="#work">Work</a><a href="#index" class="hide-sm">Index</a><a href="#play">Play</a><a href="https://github.com/Aussietin">GitHub</a></nav>
+  <a class="mark" href="#" aria-label="Top of page">&gt;_ AussieTin</a>
+  <nav aria-label="Sections"><a href="#paid">Paid</a><a href="#free">Free</a><a href="#shorts" class="hide-sm">Shorts</a><a href="#tools">Tools</a></nav>
 </header>
 
 <main>
-<section class="hero" id="top">
-  <div class="hero-grid">
-    <div>
-      <div class="eyebrow">Austin Crozier &nbsp;/&nbsp; Mackay region, QLD</div>
-      <h1>I build games, tools and self&#8209;hosted <span style="white-space:nowrap">apps<span class="dot" style="background:var(--green)"></span></span></h1>
-      <div class="lede">
-        <p><strong>Python, games and self&#8209;hosted tools: small, finished things.</strong> Each project below says what it does, what it runs on and what state it is in.</p>
-        <p>I write down what did not work as carefully as what did. Built with Claude Code and Codex as pair tools; design, decisions and testing are mine.</p>
+<section class="hhero" id="top">
+  <h1>Games and tools by AussieTin, made solo in Queensland</h1>
+  <div class="cta"><a class="primary" href="https://austin-c.itch.io">All games on itch.io</a><a href="#free">Play free now</a></div>
+</section>
+
+<section class="shelf" id="paid">
+  <h2>Paid</h2>
+  <p class="sub">Small games and kits. Every sale pays for the next one.</p>
+  <div class="cards">
+    <article class="card">
+      <img src="assets/img/g-desk-hoon.webp" width="640" height="480" loading="eager" alt="Desk Hoon key art">
+      <div class="body">
+        <h3>Desk Hoon</h3>
+        <p>A little car that does burnouts on your desktop. Windows and Linux.</p>
+        <div class="buy"><div class="price">US$2.99<small>or more</small></div><a class="btn" href="https://austin-c.itch.io/desk-hoon" rel="noopener">Buy on itch</a></div>
       </div>
-      <div class="cta"><a class="primary" href="#play">Try a browser toy</a><a href="https://github.com/Aussietin">Read the code</a></div>
-    </div>
-    <figure>
-      <pre class="plate term" tabindex="0" role="img" aria-label="Real output from nethealth check google.com on Linux: DNS 115 ms, ping 70 ms average, HTTP 301, ports 80 and 443 open, traceroute 6 hops, 5 of 5 checks passed, internet working normally">╭────────────────╮
-│ 🔎  google.com │
-╰────────────────╯
-
- Check            Status         Detail
- ──────────────────────────────────────────────────
- DNS              ✅  OK         115.1ms
- Ping             ✅  OK         70.2ms avg
- HTTP             ✅  OK         HTTP 301  ·  840ms
- Port             ✅  OK         open: 80, 443
- Traceroute       ✅  OK         6 hops
-
-  ✅  5/5 checks passed
-  Your internet is working normally.</pre>
-      <figcaption><span>nethealth check google.com</span><span>real output, Linux, 2026-10-26</span></figcaption>
-    </figure>
+    </article>
+    <article class="card">
+      <img src="assets/img/g-aussie-christmas-sound-pack.webp" width="640" height="480" loading="lazy" alt="Aussie Christmas Game Kit sound pack art">
+      <div class="body">
+        <h3>Aussie Christmas Game Kit<span class="tag">Christmas</span></h3>
+        <p>121 festive Aussie sounds plus 45 summer-Christmas pixel sprites: sleigh bells, cicadas, prawns on the barbie.</p>
+        <div class="buy"><div class="price">US$4.99<small>bundle, 2 packs</small></div><a class="btn" href="https://itch.io/s/229600" rel="noopener">Buy on itch</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <img src="assets/img/g-abandoned-network-node.webp" width="640" height="480" loading="lazy" alt="Abandoned Network Node key art">
+      <div class="body">
+        <h3>Abandoned Network Node</h3>
+        <p>Work the night shift at a failing data centre. Restore Node 7, then decide what happens to its archive.</p>
+        <div class="buy"><div class="price">Free demo<small>full game US$2.99</small></div><a class="btn" href="https://austin-c.itch.io/abandoned-network-node" rel="noopener">Try demo / buy</a></div>
+      </div>
+    </article>
   </div>
 </section>
 
-<section class="sec" id="work">
-  <div class="sec-head">
-    <div class="sec-no">01 &nbsp;Selected work</div>
-    <div><h2>Selected work.</h2><p>Public code first, then prototypes. Private repos are labelled; ask and I will show you.</p></div>
+<section class="shelf free" id="free">
+  <h2>Free to play in your browser</h2>
+  <p class="sub">No download, no sign-up. Tap and play.</p>
+  <div class="cards">
+    <article class="card">
+      <a href="https://austin-c.itch.io/chroma-curve" rel="noopener"><img src="assets/img/g-chroma-curve.webp" width="640" height="480" loading="lazy" alt="Chroma Curve key art"></a>
+      <div class="body">
+        <h3><a href="https://austin-c.itch.io/chroma-curve" rel="noopener">Chroma Curve</a></h3>
+        <p>Neon top-down time trial. Beat your ghost.</p>
+        <a class="btn" href="https://austin-c.itch.io/chroma-curve" rel="noopener">Play free</a>
+      </div>
+    </article>
+    <article class="card">
+      <a href="https://austin-c.itch.io/sparkwire-arcade-vol-1" rel="noopener"><img src="assets/img/g-sparkwire-arcade-vol-1.webp" width="640" height="480" loading="lazy" alt="Canyon Run key art"></a>
+      <div class="body">
+        <h3><a href="https://austin-c.itch.io/sparkwire-arcade-vol-1" rel="noopener">Canyon Run</a></h3>
+        <p>Fly low through a 3D canyon for medal times.</p>
+        <a class="btn" href="https://austin-c.itch.io/sparkwire-arcade-vol-1" rel="noopener">Play free</a>
+      </div>
+    </article>
+    <article class="card">
+      <a href="https://austin-c.itch.io/stormkeeper" rel="noopener"><img src="assets/img/g-stormkeeper.webp" width="640" height="480" loading="lazy" alt="Stormkeeper key art"></a>
+      <div class="body">
+        <h3><a href="https://austin-c.itch.io/stormkeeper" rel="noopener">Stormkeeper</a></h3>
+        <p>Hold the light. Bring the ships home.</p>
+        <a class="btn" href="https://austin-c.itch.io/stormkeeper" rel="noopener">Play free</a>
+      </div>
+    </article>
+    <article class="card">
+      <a href="https://austin-c.itch.io/fifth-wheel" rel="noopener"><img src="assets/img/g-fifth-wheel.webp" width="640" height="480" loading="lazy" alt="Fifth Wheel key art"></a>
+      <div class="body">
+        <h3><a href="https://austin-c.itch.io/fifth-wheel" rel="noopener">Fifth Wheel</a></h3>
+        <p>Outback reversing trials in a B-double.</p>
+        <a class="btn" href="https://austin-c.itch.io/fifth-wheel" rel="noopener">Play free</a>
+      </div>
+    </article>
+    <article class="card">
+      <a href="https://austin-c.itch.io/mill-siding" rel="noopener"><img src="assets/img/g-mill-siding.webp" width="640" height="480" loading="lazy" alt="Mill Siding key art"></a>
+      <div class="body">
+        <h3><a href="https://austin-c.itch.io/mill-siding" rel="noopener">Mill Siding</a></h3>
+        <p>Cane railway shunting puzzle at a sugar mill.</p>
+        <a class="btn" href="https://austin-c.itch.io/mill-siding" rel="noopener">Play free</a>
+      </div>
+    </article>
+    <article class="card">
+      <a href="https://austin-c.itch.io/pocket-ratoon" rel="noopener"><img src="assets/img/g-pocket-ratoon.webp" width="640" height="480" loading="lazy" alt="Pocket Ratoon key art"></a>
+      <div class="body">
+        <h3><a href="https://austin-c.itch.io/pocket-ratoon" rel="noopener">Pocket Ratoon</a></h3>
+        <p>Run a Mackay cane farm, 1954 to modern.</p>
+        <a class="btn" href="https://austin-c.itch.io/pocket-ratoon" rel="noopener">Play free</a>
+      </div>
+    </article>
+    <article class="card">
+      <a href="https://austin-c.itch.io/wasteland-convoy" rel="noopener"><img src="assets/img/g-wasteland-convoy.webp" width="640" height="480" loading="lazy" alt="Wasteland Convoy key art"></a>
+      <div class="body">
+        <h3><a href="https://austin-c.itch.io/wasteland-convoy" rel="noopener">Wasteland Convoy</a></h3>
+        <p>Squad tactics across the SA outback.</p>
+        <a class="btn" href="https://austin-c.itch.io/wasteland-convoy" rel="noopener">Play free</a>
+      </div>
+    </article>
+    <article class="card">
+      <a href="https://austin-c.itch.io/cane-creek-crossing" rel="noopener"><img src="assets/img/g-cane-creek-crossing.webp" width="640" height="480" loading="lazy" alt="Cane Creek Crossing key art"></a>
+      <div class="body">
+        <h3><a href="https://austin-c.itch.io/cane-creek-crossing" rel="noopener">Cane Creek Crossing</a></h3>
+        <p>Haul cane through wet-season mud.</p>
+        <a class="btn" href="https://austin-c.itch.io/cane-creek-crossing" rel="noopener">Play free</a>
+      </div>
+    </article>
+    <article class="card">
+      <a href="https://austin-c.itch.io/backyard-skids" rel="noopener"><img src="assets/img/g-backyard-skids.webp" width="640" height="480" loading="lazy" alt="Backyard Skids key art"></a>
+      <div class="body">
+        <h3><a href="https://austin-c.itch.io/backyard-skids" rel="noopener">Backyard Skids</a></h3>
+        <p>Build a ute in the shed, hit four tracks.</p>
+        <a class="btn" href="https://austin-c.itch.io/backyard-skids" rel="noopener">Play free</a>
+      </div>
+    </article>
   </div>
+</section>
 
+<section class="shelf" id="shorts">
+  <h2>Latest Shorts</h2>
+  <p class="sub">Gameplay clips on YouTube.</p>
+  <div class="shorts">
+    <a href="https://www.youtube.com/shorts/TJY7Y3aDhEY" rel="noopener"><img src="assets/img/short-semi.webp" width="270" height="480" loading="lazy" alt="Fifth Wheel Short thumbnail">Don't reverse a semi like this</a>
+    <a href="https://www.youtube.com/shorts/aDoldtxc7wA" rel="noopener"><img src="assets/img/short-ghost.webp" width="270" height="480" loading="lazy" alt="Chroma Curve Short thumbnail">Very satisfying to drift around your ghost</a>
+  </div>
+  <p class="more"><a class="btn ghost" href="https://www.youtube.com/@AussieTin" rel="noopener">More on YouTube @AussieTin</a></p>
+</section>
+
+<section class="sec tools-intro" id="tools">
+  <div class="sec-head">
+    <div class="sec-no">Also</div>
+    <div><h2>Tools and code.</h2><p>Open-source and self-hosted work, plus a browser toy. Private repos are labelled; ask and I will show you.</p></div>
+  </div>
   <article class="case">
     <div class="idx" aria-hidden="true">01</div>
     <div class="copy">
@@ -245,53 +383,17 @@ GET   /api/tags                 List all tags</pre>
       <figcaption><span>excerpt from the README; no screenshot yet</span><span>fig. 2</span></figcaption>
     </figure>
   </article>
-
-  <article class="case">
-    <div class="idx" aria-hidden="true">03</div>
-    <div class="copy">
-      <h3>Stormkeeper</h3>
-      <p class="lead">A small three.js browser game about a lighthouse lamp.</p>
-      <p>Aim the lamp beam to keep ships off the reef. Lose three ships and the light goes dark. A single HTML file with a vendored three.js, and no build step.</p>
-      <div class="kv"><b>stack</b> three.js &nbsp; <b>targets</b> web; Android planned</div>
-      <div class="meta"><span class="state s-hold">prototype</span><span>itch.io page not live yet</span></div>
-      <div class="chips"><span class="chip">store art is AI-generated</span></div>
-    </div>
-    <figure>
-      <img src="assets/img/stormkeeper-key.jpg" width="1280" height="720" loading="lazy" alt="Key art: a lighthouse on a rock sweeps its beam across a stormy sea while a sailing ship approaches the rocks.">
-      <figcaption><span>stormkeeper / key_art.jpg</span><span>fig. 3</span></figcaption>
-    </figure>
-  </article>
-
-  <article class="case">
-    <div class="idx" aria-hidden="true">04</div>
-    <div class="copy">
-      <h3>Abandoned Network Node</h3>
-      <p class="lead">A small 3D game set in a dead server room.</p>
-      <p>Terminal hacking, social-engineering conversations and IT ticket triage in a decaying server room, with a headless gameplay test suite. The cinematic here is an AI-generated (Veo) concept intro, not in-game footage.</p>
-      <div class="kv"><b>engine</b> godot 4.7 &nbsp; <b>targets</b> desktop</div>
-      <div class="meta"><span class="state s-hold">prototype</span><span>private repo</span></div>
-      <div class="chips"><span class="chip">cinematic is AI-generated (Veo)</span></div>
-    </div>
-    <figure>
-      <video controls playsinline preload="none" poster="assets/img/ann-poster.jpg" width="1280" height="720" aria-label="Abandoned Network Node concept cinematic, AI-generated">
-        <source src="assets/abandoned-network-node-cinematic.mp4" type="video/mp4">
-        <a href="assets/abandoned-network-node-cinematic.mp4">Download the cinematic (MP4)</a>
-      </video>
-      <figcaption><span>concept intro, AI-generated (Veo), not in-game footage</span><span>fig. 4</span></figcaption>
-    </figure>
-  </article>
 </section>
 
 <section class="sec" id="index">
   <div class="sec-head">
-    <div class="sec-no">02 &nbsp;Index</div>
+    <div class="sec-no">Index</div>
     <div><h2>Everything else.</h2><p>Smaller and private work. Private repos are labelled; ask and I will show you.</p></div>
   </div>
   <div class="index">
     <div></div>
     <ul>
       <li><b>Lucky Strike</b><span>A slot-machine toy with animated reels, playable below.</span><em class="state s-play">playable</em></li>
-      <li><b>Sparkwire Arcade Vol 1</b><span>Eight tiny browser games.</span><em class="state s-hold">prototype, private</em></li>
       <li><b>Cane Cutter</b><span>A hobby farm game made to play with mates.</span><em class="state s-hold">prototype, private</em></li>
       <li><b>Grog Compass</b><span>A marine app built with React and Capacitor, with a Cloudflare Worker backend.</span><em class="state s-priv">private, demo on request</em></li>
     </ul>
@@ -300,7 +402,7 @@ GET   /api/tags                 List all tags</pre>
 
 <section class="sec" id="play">
   <div class="sec-head">
-    <div class="sec-no">03 &nbsp;Play</div>
+    <div class="sec-no">Play</div>
     <div><h2>Lucky Strike.</h2><p>A slot-machine toy with animated reels, embedded from this site. Play money only; your balance is kept in your browser.</p></div>
   </div>
   <div class="index"><div></div>
@@ -310,12 +412,18 @@ GET   /api/tags                 List all tags</pre>
 
 </main>
 
+</main>
+
 <footer>
-  <div><a href="https://github.com/Aussietin">github.com/Aussietin</a><a href="privacy.html">Privacy (vault-tasks-sync tool policy)</a><a href="https://crozierit.com.au">Local IT help: crozierit.com.au</a></div>
-  <div><span style="color:var(--green)">&gt;_</span> Austin Crozier</div>
-  <p class="foot-line" style="flex-basis:100%">This page loads fonts from Google Fonts. Lucky Strike stores its play-money balance in your browser local storage; nothing is sent to me. No analytics or cookies.</p>
+  <div><a href="https://austin-c.itch.io">itch.io</a><a href="https://www.youtube.com/@AussieTin">YouTube</a><a href="https://github.com/Aussietin">GitHub</a><a href="privacy.html">Privacy (vault-tasks-sync tool policy)</a></div>
+  <div style="flex-basis:100%">Need IT work done? <a href="https://crozierit.com.au" style="color:var(--green)">Crozier IT: crozierit.com.au</a></div>
+  <div><span style="color:var(--green)">&gt;_</span> AussieTin / Austin Crozier</div>
+  <p class="foot-line" style="flex-basis:100%">This page loads fonts from Google Fonts. Lucky Strike stores its play-money balance in your browser local storage; nothing is sent to me. No cookies. Links to itch.io and YouTube are served by those sites.</p>
 </footer>
 
 </div>
+<!-- TODO(Austin): paste your Cloudflare Web Analytics token, then uncomment.
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "CF_WEB_ANALYTICS_TOKEN"}'></script>
+-->
 </body>
 </html>
