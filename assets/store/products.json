@@ -1,0 +1,909 @@
+{
+  "checked": "2026-12-27T23:54+10:00",
+  "note": "Public store facts read from the live pages. Prices in USD. sale_ends is UTC; after it, show the normal price.",
+  "profiles": {
+    "itch.io": "https://sparkwirelab.itch.io/",
+    "Google Play": "https://play.google.com/store/apps/dev?id=8638727012230159037"
+  },
+  "sale_bundle": {
+    "title": "Winter Sale 2026",
+    "url": "https://itch.io/s/245895/winter-sale-2026",
+    "items": [
+      "crewbelt",
+      "crewbelt-team",
+      "derelict-server-room",
+      "desk-hoon",
+      "rustic-homestead-furniture"
+    ],
+    "price": 28.7,
+    "currency": "USD",
+    "ends": "2027-01-05T18:00:00Z"
+  },
+  "products": [
+    {
+      "slug": "abandoned-network-node",
+      "title": "Abandoned Network Node",
+      "url": "https://sparkwirelab.itch.io/abandoned-network-node",
+      "tagline": "Work the night shift at a failing data centre. Restore Node 7, then decide what happens to its archive.",
+      "store": "itch.io",
+      "kind": "game",
+      "platforms": [
+        "Browser",
+        "Windows",
+        "Linux"
+      ],
+      "genre": "Simulation, Puzzle",
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "pay-what-you-want",
+        "normal": 0,
+        "sale": null,
+        "sale_percent": null,
+        "sale_ends": null
+      },
+      "sampler_for": null,
+      "bundle_of": null,
+      "cover": "covers/abandoned-network-node.webp",
+      "cover_size": [
+        630,
+        500
+      ]
+    },
+    {
+      "slug": "ab-line-evolve",
+      "title": "AB Line Evolve",
+      "url": "https://sparkwirelab.itch.io/ab-line-evolve",
+      "tagline": "Train an autonomous tractor fleet to work a multi-row paddock.",
+      "store": "itch.io",
+      "kind": "game",
+      "platforms": [
+        "Browser"
+      ],
+      "genre": "Simulation",
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "free",
+        "normal": 0,
+        "sale": null,
+        "sale_percent": null,
+        "sale_ends": null
+      },
+      "sampler_for": null,
+      "bundle_of": null,
+      "cover": "covers/ab-line-evolve.webp",
+      "cover_size": [
+        640,
+        508
+      ]
+    },
+    {
+      "slug": "aussie-christmas-sound-pack",
+      "title": "Aussie Christmas SFX + Loops",
+      "url": "https://sparkwirelab.itch.io/aussie-christmas-sound-pack",
+      "tagline": "121 festive and Aussie summer sounds: sleigh bells, cicadas, BBQ, cricket, plus 5 Christmas music loops.",
+      "store": "itch.io",
+      "kind": "audio",
+      "platforms": [],
+      "genre": null,
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "paid",
+        "normal": 1.0,
+        "sale": null,
+        "sale_percent": null,
+        "sale_ends": null,
+        "pay_more_allowed": true
+      },
+      "sampler_for": null,
+      "bundle_of": null,
+      "cover": "covers/aussie-christmas-sound-pack.webp",
+      "cover_size": [
+        640,
+        535
+      ]
+    },
+    {
+      "slug": "aussie-christmas-sprite-pack",
+      "title": "Aussie Christmas Pixel Sprites",
+      "url": "https://sparkwirelab.itch.io/aussie-christmas-sprite-pack",
+      "tagline": "45 summer-Christmas pixel sprites, 24 UI icons, 3 animations: Santa in boardies, prawns on the barbie, kookaburra.",
+      "store": "itch.io",
+      "kind": "sprites",
+      "platforms": [],
+      "genre": null,
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "paid",
+        "normal": 1.0,
+        "sale": null,
+        "sale_percent": null,
+        "sale_ends": null,
+        "pay_more_allowed": true
+      },
+      "sampler_for": null,
+      "bundle_of": null,
+      "cover": "covers/aussie-christmas-sprite-pack.webp",
+      "cover_size": [
+        630,
+        500
+      ]
+    },
+    {
+      "slug": "backyard-skids",
+      "title": "Backyard Skids",
+      "url": "https://sparkwirelab.itch.io/backyard-skids",
+      "tagline": "Build a ute bolt by bolt in a backyard shed, then see what it can do on four local tracks.",
+      "store": "itch.io",
+      "kind": "game",
+      "platforms": [
+        "Browser"
+      ],
+      "genre": "Racing, Simulation",
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "free",
+        "normal": 0,
+        "sale": null,
+        "sale_percent": null,
+        "sale_ends": null
+      },
+      "sampler_for": null,
+      "bundle_of": null,
+      "cover": "covers/backyard-skids.webp",
+      "cover_size": [
+        630,
+        500
+      ]
+    },
+    {
+      "slug": "badge-in",
+      "title": "Badge-In",
+      "url": "https://sparkwirelab.itch.io/badge-in",
+      "tagline": "Someone badged in at 23:47 and never badged out. Dig through a stranger's PC to find who took the ledger.",
+      "store": "itch.io",
+      "kind": "game",
+      "platforms": [
+        "Browser"
+      ],
+      "genre": "Puzzle",
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "free",
+        "normal": 0,
+        "sale": null,
+        "sale_percent": null,
+        "sale_ends": null
+      },
+      "sampler_for": null,
+      "bundle_of": null,
+      "cover": "covers/badge-in.webp",
+      "cover_size": [
+        630,
+        500
+      ]
+    },
+    {
+      "slug": "cane-creek-crossing",
+      "title": "Cane Creek Crossing",
+      "url": "https://sparkwirelab.itch.io/cane-creek-crossing",
+      "tagline": "Haul cane and work heavy machinery through wet-season Queensland mud.",
+      "store": "itch.io",
+      "kind": "game",
+      "platforms": [
+        "Browser"
+      ],
+      "genre": "Simulation",
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "free",
+        "normal": 0,
+        "sale": null,
+        "sale_percent": null,
+        "sale_ends": null
+      },
+      "sampler_for": null,
+      "bundle_of": null,
+      "cover": "covers/cane-creek-crossing.webp",
+      "cover_size": [
+        630,
+        500
+      ]
+    },
+    {
+      "slug": "cane-cutter",
+      "title": "Cane Cutter (Free Demo)",
+      "url": "https://sparkwirelab.itch.io/cane-cutter",
+      "tagline": "Drive a cane harvester, run the haulouts, beat the mill: a Queensland sugarcane farm sim. Free browser demo.",
+      "store": "itch.io",
+      "kind": "game",
+      "platforms": [
+        "Browser"
+      ],
+      "genre": "Simulation",
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "free",
+        "normal": 0,
+        "sale": null,
+        "sale_percent": null,
+        "sale_ends": null
+      },
+      "sampler_for": null,
+      "bundle_of": null,
+      "cover": "covers/cane-cutter.webp",
+      "cover_size": [
+        630,
+        500
+      ]
+    },
+    {
+      "slug": "chroma-curve",
+      "title": "Chroma Curve",
+      "url": "https://sparkwirelab.itch.io/chroma-curve",
+      "tagline": "Top-down neon time trial. Three tracks, three cars, and a ghost of your best lap to beat.",
+      "store": "itch.io",
+      "kind": "game",
+      "platforms": [
+        "Browser"
+      ],
+      "genre": "Racing",
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "pay-what-you-want",
+        "normal": 0,
+        "sale": null,
+        "sale_percent": null,
+        "sale_ends": null
+      },
+      "sampler_for": null,
+      "bundle_of": null,
+      "cover": "covers/chroma-curve.webp",
+      "cover_size": [
+        630,
+        500
+      ]
+    },
+    {
+      "slug": "crewbelt",
+      "title": "Crewbelt: guardrails for Claude Code agents (hooks, send gate, handoffs)",
+      "url": "https://sparkwirelab.itch.io/crewbelt",
+      "tagline": "Hooks and rules for running several Claude Code agents. Blocks pkill -f, gates work sends, guards private folders.",
+      "store": "itch.io",
+      "kind": "tool",
+      "platforms": [],
+      "genre": null,
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "paid",
+        "normal": 9.0,
+        "sale": 6.3,
+        "sale_percent": 30,
+        "sale_ends": "2027-01-05T18:00:00Z",
+        "pay_more_allowed": true
+      },
+      "sampler_for": null,
+      "bundle_of": null,
+      "cover": "covers/crewbelt.webp",
+      "cover_size": [
+        630,
+        500
+      ]
+    },
+    {
+      "slug": "crewbelt-sampler",
+      "title": "Crewbelt Sampler: process-match guard",
+      "url": "https://sparkwirelab.itch.io/crewbelt-sampler",
+      "tagline": "Free sampler for Crewbelt: the process-match guard as a single file. MIT licensed.",
+      "store": "itch.io",
+      "kind": "tool",
+      "platforms": [],
+      "genre": null,
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "free",
+        "normal": 0,
+        "sale": null,
+        "sale_percent": null,
+        "sale_ends": null
+      },
+      "sampler_for": "crewbelt",
+      "bundle_of": null,
+      "cover": "covers/crewbelt-sampler.webp",
+      "cover_size": [
+        630,
+        500
+      ]
+    },
+    {
+      "slug": "crewbelt-team",
+      "title": "Crewbelt - Team licence (5 seats)",
+      "url": "https://sparkwirelab.itch.io/crewbelt-team",
+      "tagline": "Crewbelt for teams: 5 named seats, one organisation. Hooks, rules and review method for Claude Code agents.",
+      "store": "itch.io",
+      "kind": "tool",
+      "platforms": [],
+      "genre": null,
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "paid",
+        "normal": 29.0,
+        "sale": 20.3,
+        "sale_percent": 30,
+        "sale_ends": "2027-01-05T18:00:00Z",
+        "pay_more_allowed": true
+      },
+      "sampler_for": null,
+      "bundle_of": null,
+      "cover": "covers/crewbelt-team.webp",
+      "cover_size": [
+        630,
+        500
+      ]
+    },
+    {
+      "slug": "demo-rpg",
+      "title": "Aman11's Demo RPG Chapter 1",
+      "url": "https://sparkwirelab.itch.io/demo-rpg",
+      "tagline": "Demo Alfa",
+      "store": "itch.io",
+      "kind": "game",
+      "platforms": [],
+      "genre": "Role Playing",
+      "status": "Prototype",
+      "price": {
+        "currency": "USD",
+        "model": "pay-what-you-want",
+        "normal": 0,
+        "sale": null,
+        "sale_percent": null,
+        "sale_ends": null
+      },
+      "sampler_for": null,
+      "bundle_of": null,
+      "cover": "covers/demo-rpg.webp",
+      "cover_size": [
+        638,
+        480
+      ]
+    },
+    {
+      "slug": "derelict-server-room",
+      "title": "Derelict Server Room: 79 Low Poly Props",
+      "url": "https://sparkwirelab.itch.io/derelict-server-room",
+      "tagline": "79 low-poly props for derelict server rooms: CRT terminals, racks, pipes, crates. GLB, FBX, .blend, Godot demo.",
+      "store": "itch.io",
+      "kind": "prop pack",
+      "platforms": [],
+      "genre": null,
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "paid",
+        "normal": 1.0,
+        "sale": 0.7,
+        "sale_percent": 30,
+        "sale_ends": "2027-01-05T18:00:00Z",
+        "pay_more_allowed": true
+      },
+      "sampler_for": null,
+      "bundle_of": null,
+      "cover": "covers/derelict-server-room.webp",
+      "cover_size": [
+        630,
+        500
+      ]
+    },
+    {
+      "slug": "derelict-server-room-sampler",
+      "title": "Derelict Server Room Sampler: 5 Free Low Poly Props",
+      "url": "https://sparkwirelab.itch.io/derelict-server-room-sampler",
+      "tagline": "Five free low-poly props from the Derelict Server Room pack: CRT terminal, rack, breaker panel, barrel, crate.",
+      "store": "itch.io",
+      "kind": "prop pack",
+      "platforms": [],
+      "genre": null,
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "pay-what-you-want",
+        "normal": 0,
+        "sale": null,
+        "sale_percent": null,
+        "sale_ends": null
+      },
+      "sampler_for": "derelict-server-room",
+      "bundle_of": null,
+      "cover": "covers/derelict-server-room-sampler.webp",
+      "cover_size": [
+        630,
+        500
+      ]
+    },
+    {
+      "slug": "desk-hoon",
+      "title": "Desk Hoon",
+      "url": "https://sparkwirelab.itch.io/desk-hoon",
+      "tagline": "A little car that does burnouts on your desktop.",
+      "store": "itch.io",
+      "kind": "game",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "genre": null,
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "paid",
+        "normal": 1.0,
+        "sale": 0.7,
+        "sale_percent": 30,
+        "sale_ends": "2027-01-05T18:00:00Z",
+        "pay_more_allowed": true
+      },
+      "sampler_for": null,
+      "bundle_of": null,
+      "cover": "covers/desk-hoon.webp",
+      "cover_size": [
+        630,
+        500
+      ]
+    },
+    {
+      "slug": "fifth-wheel",
+      "title": "Fifth Wheel",
+      "url": "https://sparkwirelab.itch.io/fifth-wheel",
+      "tagline": "Outback Queensland reversing trials: twelve yards, one B-double.",
+      "store": "itch.io",
+      "kind": "game",
+      "platforms": [
+        "Browser"
+      ],
+      "genre": "Puzzle, Simulation",
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "free",
+        "normal": 0,
+        "sale": null,
+        "sale_percent": null,
+        "sale_ends": null
+      },
+      "sampler_for": null,
+      "bundle_of": null,
+      "cover": "covers/fifth-wheel.webp",
+      "cover_size": [
+        630,
+        500
+      ]
+    },
+    {
+      "slug": "idle-silicon-workshop",
+      "title": "Idle Silicon Workshop",
+      "url": "https://sparkwirelab.itch.io/idle-silicon-workshop",
+      "tagline": "Build a beige PC into a mainframe in a calm, no-click idle game. Offline progress, no ads, no tracking.",
+      "store": "itch.io",
+      "kind": "game",
+      "platforms": [
+        "Browser"
+      ],
+      "genre": null,
+      "status": "In development",
+      "price": {
+        "currency": "USD",
+        "model": "free",
+        "normal": 0,
+        "sale": null,
+        "sale_percent": null,
+        "sale_ends": null
+      },
+      "sampler_for": null,
+      "bundle_of": null,
+      "cover": "covers/idle-silicon-workshop.webp",
+      "cover_size": [
+        630,
+        500
+      ]
+    },
+    {
+      "slug": "industrial-plant-and-yard",
+      "title": "Industrial Plant & Yard: 82 3D Props",
+      "url": "https://sparkwirelab.itch.io/industrial-plant-and-yard",
+      "tagline": "82 low-poly industrial props: transformers, chillers, pumps, roller doors, fences and vans. GLB, FBX, .blend.",
+      "store": "itch.io",
+      "kind": "prop pack",
+      "platforms": [],
+      "genre": null,
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "paid",
+        "normal": 1.0,
+        "sale": null,
+        "sale_percent": null,
+        "sale_ends": null,
+        "pay_more_allowed": true
+      },
+      "sampler_for": null,
+      "bundle_of": null,
+      "cover": "covers/industrial-plant-and-yard.webp",
+      "cover_size": [
+        630,
+        500
+      ]
+    },
+    {
+      "slug": "industrial-plant-and-yard-sampler",
+      "title": "Industrial Plant & Yard - Free Sampler (6 Low Poly 3D Props)",
+      "url": "https://sparkwirelab.itch.io/industrial-plant-and-yard-sampler",
+      "tagline": "6 free industrial props (GLB + FBX) from the 82-prop Industrial Plant & Yard pack.",
+      "store": "itch.io",
+      "kind": "prop pack",
+      "platforms": [],
+      "genre": null,
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "free",
+        "normal": 0,
+        "sale": null,
+        "sale_percent": null,
+        "sale_ends": null
+      },
+      "sampler_for": "industrial-plant-and-yard",
+      "bundle_of": null,
+      "cover": "covers/industrial-plant-and-yard-sampler.webp",
+      "cover_size": [
+        630,
+        500
+      ]
+    },
+    {
+      "slug": "low-poly-props-everything-bundle",
+      "title": "Everything Bundle: 234 Low Poly 3D Server, Factory & Homestead Props",
+      "url": "https://sparkwirelab.itch.io/low-poly-props-everything-bundle",
+      "tagline": "234 low poly 3D props in one download: industrial, rustic homestead and derelict server room. GLB and FBX.",
+      "store": "itch.io",
+      "kind": "prop pack",
+      "platforms": [],
+      "genre": null,
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "paid",
+        "normal": 1.5,
+        "sale": null,
+        "sale_percent": null,
+        "sale_ends": null,
+        "pay_more_allowed": true
+      },
+      "sampler_for": null,
+      "bundle_of": [
+        "industrial-plant-and-yard",
+        "rustic-homestead-furniture",
+        "derelict-server-room"
+      ],
+      "cover": "covers/low-poly-props-everything-bundle.webp",
+      "cover_size": [
+        630,
+        500
+      ]
+    },
+    {
+      "slug": "mill-siding",
+      "title": "Mill Siding",
+      "url": "https://sparkwirelab.itch.io/mill-siding",
+      "tagline": "A cane railway shunting puzzle: fifteen jobs at a Queensland sugar mill.",
+      "store": "itch.io",
+      "kind": "game",
+      "platforms": [
+        "Browser"
+      ],
+      "genre": "Puzzle",
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "free",
+        "normal": 0,
+        "sale": null,
+        "sale_percent": null,
+        "sale_ends": null
+      },
+      "sampler_for": null,
+      "bundle_of": null,
+      "cover": "covers/mill-siding.webp",
+      "cover_size": [
+        630,
+        500
+      ]
+    },
+    {
+      "slug": "particle-hands",
+      "title": "Particle Hands",
+      "url": "https://sparkwirelab.itch.io/particle-hands",
+      "tagline": "Shape a galaxy, play a synth, or sculpt in 3D with a webcam, mouse, or touchscreen.",
+      "store": "itch.io",
+      "kind": "game",
+      "platforms": [
+        "Browser"
+      ],
+      "genre": null,
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "free",
+        "normal": 0,
+        "sale": null,
+        "sale_percent": null,
+        "sale_ends": null
+      },
+      "sampler_for": null,
+      "bundle_of": null,
+      "cover": "covers/particle-hands.webp",
+      "cover_size": [
+        630,
+        500
+      ]
+    },
+    {
+      "slug": "pocket-ratoon",
+      "title": "Pocket Ratoon",
+      "url": "https://sparkwirelab.itch.io/pocket-ratoon",
+      "tagline": "Run a Queensland cane farm: harvest, haul and grow from 1954 hand gangs to modern tech.",
+      "store": "itch.io",
+      "kind": "game",
+      "platforms": [
+        "Browser"
+      ],
+      "genre": "Simulation",
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "free",
+        "normal": 0,
+        "sale": null,
+        "sale_percent": null,
+        "sale_ends": null
+      },
+      "sampler_for": null,
+      "bundle_of": null,
+      "cover": "covers/pocket-ratoon.webp",
+      "cover_size": [
+        630,
+        500
+      ]
+    },
+    {
+      "slug": "psx-interior-kit",
+      "title": "PSX Interior Kit: Modular PS1-Style Office, Apartment & Shop",
+      "url": "https://sparkwirelab.itch.io/psx-interior-kit",
+      "tagline": "399 PS1-style pieces: modular walls, office, flat, kitchen, bathroom and a stocked shop",
+      "store": "itch.io",
+      "kind": "prop pack",
+      "platforms": [],
+      "genre": null,
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "paid",
+        "normal": 3.99,
+        "sale": null,
+        "sale_percent": null,
+        "sale_ends": null,
+        "pay_more_allowed": true
+      },
+      "sampler_for": null,
+      "bundle_of": null,
+      "cover": "covers/psx-interior-kit.webp",
+      "cover_size": [
+        630,
+        500
+      ]
+    },
+    {
+      "slug": "rustic-homestead-furniture",
+      "title": "Rustic Homestead: 73 Low Poly Props",
+      "url": "https://sparkwirelab.itch.io/rustic-homestead-furniture",
+      "tagline": "73 farmhouse and verandah props in weathered timber, tin, enamel and leather. GLB, FBX and OBJ with 4 LODs.",
+      "store": "itch.io",
+      "kind": "prop pack",
+      "platforms": [],
+      "genre": null,
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "paid",
+        "normal": 1.0,
+        "sale": 0.7,
+        "sale_percent": 30,
+        "sale_ends": "2027-01-05T18:00:00Z",
+        "pay_more_allowed": true
+      },
+      "sampler_for": null,
+      "bundle_of": null,
+      "cover": "covers/rustic-homestead-furniture.webp",
+      "cover_size": [
+        630,
+        500
+      ]
+    },
+    {
+      "slug": "rustic-homestead-furniture-sampler",
+      "title": "Rustic Homestead Furniture - Free Sampler (8 Low Poly 3D Props)",
+      "url": "https://sparkwirelab.itch.io/rustic-homestead-furniture-sampler",
+      "tagline": "8 free farmhouse props (GLB, FBX, OBJ + LODs) from the 73-prop Rustic Homestead Furniture pack.",
+      "store": "itch.io",
+      "kind": "prop pack",
+      "platforms": [],
+      "genre": null,
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "free",
+        "normal": 0,
+        "sale": null,
+        "sale_percent": null,
+        "sale_ends": null
+      },
+      "sampler_for": "rustic-homestead-furniture",
+      "bundle_of": null,
+      "cover": "covers/rustic-homestead-furniture-sampler.webp",
+      "cover_size": [
+        630,
+        500
+      ]
+    },
+    {
+      "slug": "sparkwire-arcade-vol-1",
+      "title": "Canyon Run",
+      "url": "https://sparkwirelab.itch.io/sparkwire-arcade-vol-1",
+      "tagline": "Fly low through a sunlit 3D canyon and chase the medal times.",
+      "store": "itch.io",
+      "kind": "game",
+      "platforms": [
+        "Browser"
+      ],
+      "genre": "Action, Racing",
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "free",
+        "normal": 0,
+        "sale": null,
+        "sale_percent": null,
+        "sale_ends": null
+      },
+      "sampler_for": null,
+      "bundle_of": null,
+      "cover": "covers/sparkwire-arcade-vol-1.webp",
+      "cover_size": [
+        630,
+        500
+      ]
+    },
+    {
+      "slug": "stormkeeper",
+      "title": "Stormkeeper",
+      "url": "https://sparkwirelab.itch.io/stormkeeper",
+      "tagline": "Hold the light. Bring them home.",
+      "store": "itch.io",
+      "kind": "game",
+      "platforms": [
+        "Browser"
+      ],
+      "genre": "Action",
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "free",
+        "normal": 0,
+        "sale": null,
+        "sale_percent": null,
+        "sale_ends": null
+      },
+      "sampler_for": null,
+      "bundle_of": null,
+      "cover": "covers/stormkeeper.webp",
+      "cover_size": [
+        630,
+        500
+      ]
+    },
+    {
+      "slug": "wasteland-convoy",
+      "title": "Wasteland Convoy",
+      "url": "https://sparkwirelab.itch.io/wasteland-convoy",
+      "tagline": "Turn-based squad tactics and a convoy road crawl across the South Australian outback.",
+      "store": "itch.io",
+      "kind": "game",
+      "platforms": [
+        "Browser"
+      ],
+      "genre": "Strategy, Role Playing, Survival",
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "free",
+        "normal": 0,
+        "sale": null,
+        "sale_percent": null,
+        "sale_ends": null
+      },
+      "sampler_for": null,
+      "bundle_of": null,
+      "cover": "covers/wasteland-convoy.webp",
+      "cover_size": [
+        630,
+        500
+      ]
+    },
+    {
+      "slug": "grog-compass",
+      "title": "Grog Compass: Bottle Shops",
+      "url": "https://play.google.com/store/apps/details?id=com.crozierit.grogcompass",
+      "tagline": "Pirate compass to the nearest bottle shop. Queensland only. No ads, no account.",
+      "store": "Google Play",
+      "kind": "app",
+      "platforms": [
+        "Android"
+      ],
+      "genre": null,
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "free",
+        "normal": 0,
+        "sale": null,
+        "sale_percent": null,
+        "sale_ends": null
+      },
+      "sampler_for": null,
+      "bundle_of": null,
+      "cover": "covers/grog-compass.webp",
+      "cover_size": [
+        512,
+        512
+      ]
+    },
+    {
+      "slug": "haulout",
+      "title": "Haulout: Mud & Cane Country",
+      "url": "https://play.google.com/store/apps/details?id=com.crozierit.haulout",
+      "tagline": "Haul cane and run heavy machines through wet-season mud. Offline, no ads.",
+      "store": "Google Play",
+      "kind": "game",
+      "platforms": [
+        "Android"
+      ],
+      "genre": null,
+      "status": "Released",
+      "price": {
+        "currency": "USD",
+        "model": "free",
+        "normal": 0,
+        "sale": null,
+        "sale_percent": null,
+        "sale_ends": null
+      },
+      "sampler_for": null,
+      "bundle_of": null,
+      "cover": "covers/haulout.webp",
+      "cover_size": [
+        512,
+        512
+      ]
+    }
+  ]
+}
